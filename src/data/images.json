@@ -1,0 +1,1230 @@
+{
+ "backhoe": {
+  "variants": [
+   {
+    "file": "backhoe-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "backhoe-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "backhoe-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "backhoe.webp",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "alt": "Backhoe loader digging at the edge of a field",
+  "w": 1600,
+  "h": 1067
+ },
+ "clearing": {
+  "variants": [
+   {
+    "file": "clearing-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "clearing-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "clearing-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "clearing.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "clearing-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Tracked loader pushing red clay while clearing a wooded homesite",
+  "w": 1600,
+  "h": 1067
+ },
+ "clearing-2": {
+  "variants": [
+   {
+    "file": "clearing-2-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "clearing-2-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "clearing-2-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "clearing-2.webp",
+    "w": 1600,
+    "h": 1200
+   }
+  ],
+  "alt": "Compact track loader parked on fresh gravel at the edge of autumn woods",
+  "w": 1600,
+  "h": 1200
+ },
+ "clearing-m": {
+  "variants": [
+   {
+    "file": "clearing-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "clearing-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Tracked loader pushing red clay while clearing a wooded homesite",
+  "w": 1200,
+  "h": 2180
+ },
+ "crew": {
+  "variants": [
+   {
+    "file": "crew-560.webp",
+    "w": 560,
+    "h": 350
+   },
+   {
+    "file": "crew-800.webp",
+    "w": 800,
+    "h": 500
+   },
+   {
+    "file": "crew-1200.webp",
+    "w": 1200,
+    "h": 750
+   },
+   {
+    "file": "crew.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ],
+  "alt": "Construction crew in hard hats working with shovels",
+  "w": 1600,
+  "h": 1000
+ },
+ "cta-dusk": {
+  "variants": [
+   {
+    "file": "cta-dusk-560.webp",
+    "w": 560,
+    "h": 421
+   },
+   {
+    "file": "cta-dusk-800.webp",
+    "w": 800,
+    "h": 601
+   },
+   {
+    "file": "cta-dusk-1200.webp",
+    "w": 1200,
+    "h": 901
+   },
+   {
+    "file": "cta-dusk.webp",
+    "w": 1800,
+    "h": 1352
+   }
+  ],
+  "alt": "Two excavators silhouetted on a job site at dusk",
+  "w": 1800,
+  "h": 1352
+ },
+ "culvert": {
+  "variants": [
+   {
+    "file": "culvert-560.webp",
+    "w": 560,
+    "h": 840
+   },
+   {
+    "file": "culvert-800.webp",
+    "w": 800,
+    "h": 1200
+   },
+   {
+    "file": "culvert.webp",
+    "w": 1200,
+    "h": 1800
+   }
+  ],
+  "alt": "Creek flowing through a culvert under a rural road",
+  "w": 1200,
+  "h": 1800
+ },
+ "demolition": {
+  "variants": [
+   {
+    "file": "demolition-560.webp",
+    "w": 560,
+    "h": 840
+   },
+   {
+    "file": "demolition-800.webp",
+    "w": 800,
+    "h": 1200
+   },
+   {
+    "file": "demolition.webp",
+    "w": 1200,
+    "h": 1800
+   },
+   {
+    "file": "demolition-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Excavator demolishing a multi-story building while a supervisor watches",
+  "w": 1200,
+  "h": 1800
+ },
+ "demolition-m": {
+  "variants": [
+   {
+    "file": "demolition-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "demolition-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Excavator demolishing a multi-story building while a supervisor watches",
+  "w": 1200,
+  "h": 2180
+ },
+ "driveway": {
+  "variants": [
+   {
+    "file": "driveway-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "driveway-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "driveway-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "driveway.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "driveway-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Gravel driveway running beside a wooden fence and trees",
+  "w": 1600,
+  "h": 1067
+ },
+ "driveway-m": {
+  "variants": [
+   {
+    "file": "driveway-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "driveway-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Gravel driveway running beside a wooden fence and trees",
+  "w": 1200,
+  "h": 2180
+ },
+ "excavator-gravel": {
+  "variants": [
+   {
+    "file": "excavator-gravel-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "excavator-gravel-800.webp",
+    "w": 800,
+    "h": 532
+   },
+   {
+    "file": "excavator-gravel-1200.webp",
+    "w": 1200,
+    "h": 799
+   },
+   {
+    "file": "excavator-gravel.webp",
+    "w": 1600,
+    "h": 1065
+   }
+  ],
+  "alt": "Excavator bucket resting on crushed stone with mountains behind",
+  "w": 1600,
+  "h": 1065
+ },
+ "excavator-sky": {
+  "variants": [
+   {
+    "file": "excavator-sky-560.webp",
+    "w": 560,
+    "h": 840
+   },
+   {
+    "file": "excavator-sky-800.webp",
+    "w": 800,
+    "h": 1199
+   },
+   {
+    "file": "excavator-sky.webp",
+    "w": 1200,
+    "h": 1799
+   }
+  ],
+  "alt": "Excavator lifting a bucket of dirt against a bright sky",
+  "w": 1200,
+  "h": 1799
+ },
+ "excavator-trench": {
+  "variants": [
+   {
+    "file": "excavator-trench-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "excavator-trench-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "excavator-trench-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "excavator-trench.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "file": "excavator-trench-2400.webp",
+    "w": 2400,
+    "h": 1800
+   }
+  ],
+  "alt": "Operator digging a trench with a tracked excavator",
+  "w": 1600,
+  "h": 1200
+ },
+ "excavator-trench-m": {
+  "variants": [
+   {
+    "file": "excavator-trench-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "excavator-trench-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Operator digging a trench with a tracked excavator",
+  "w": 1200,
+  "h": 2180
+ },
+ "foundation": {
+  "variants": [
+   {
+    "file": "foundation-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "foundation-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "foundation-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "foundation.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "foundation-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Excavator digging a deep foundation beside retaining walls",
+  "w": 1600,
+  "h": 1067
+ },
+ "foundation-m": {
+  "variants": [
+   {
+    "file": "foundation-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "foundation-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Excavator digging a deep foundation beside retaining walls",
+  "w": 1200,
+  "h": 2180
+ },
+ "framing": {
+  "variants": [
+   {
+    "file": "framing-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "framing-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "framing-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "framing.webp",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "alt": "New home framing standing on a freshly graded lot",
+  "w": 1600,
+  "h": 1067
+ },
+ "french-drain": {
+  "variants": [
+   {
+    "file": "french-drain-560.webp",
+    "w": 560,
+    "h": 371
+   },
+   {
+    "file": "french-drain-800.webp",
+    "w": 800,
+    "h": 530
+   },
+   {
+    "file": "french-drain-1200.webp",
+    "w": 1200,
+    "h": 795
+   },
+   {
+    "file": "french-drain.webp",
+    "w": 1600,
+    "h": 1060
+   },
+   {
+    "file": "french-drain-2400.webp",
+    "w": 2400,
+    "h": 1589
+   }
+  ],
+  "alt": "Freshly dug French drain trench crossing a green lawn",
+  "w": 1600,
+  "h": 1060
+ },
+ "french-drain-m": {
+  "variants": [
+   {
+    "file": "french-drain-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "french-drain-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Freshly dug French drain trench crossing a green lawn",
+  "w": 1200,
+  "h": 2180
+ },
+ "grading": {
+  "variants": [
+   {
+    "file": "grading-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "grading-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "grading-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "grading.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "grading-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Motor grader and excavator shaping a residential development",
+  "w": 1600,
+  "h": 1067
+ },
+ "grading-2": {
+  "variants": [
+   {
+    "file": "grading-2-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "grading-2-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "grading-2-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "grading-2.webp",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "alt": "Dozer working across a dusty site at sunrise",
+  "w": 1600,
+  "h": 1067
+ },
+ "grading-m": {
+  "variants": [
+   {
+    "file": "grading-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "grading-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Motor grader and excavator shaping a residential development",
+  "w": 1200,
+  "h": 2180
+ },
+ "gravel-road": {
+  "variants": [
+   {
+    "file": "gravel-road-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "gravel-road-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "gravel-road-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "gravel-road.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "gravel-road-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Curving gravel road between white board fences",
+  "w": 1600,
+  "h": 1067
+ },
+ "gravel-road-m": {
+  "variants": [
+   {
+    "file": "gravel-road-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "gravel-road-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Curving gravel road between white board fences",
+  "w": 1200,
+  "h": 2180
+ },
+ "hauling": {
+  "variants": [
+   {
+    "file": "hauling-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "hauling-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "hauling-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "hauling.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "hauling-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Articulated dump truck hauling dirt across a site",
+  "w": 1600,
+  "h": 1067
+ },
+ "hauling-m": {
+  "variants": [
+   {
+    "file": "hauling-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "hauling-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Articulated dump truck hauling dirt across a site",
+  "w": 1200,
+  "h": 2180
+ },
+ "hero": {
+  "variants": [
+   {
+    "file": "hero-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "hero-800.webp",
+    "w": 800,
+    "h": 533
+   },
+   {
+    "file": "hero-1200.webp",
+    "w": 1200,
+    "h": 799
+   },
+   {
+    "file": "hero.webp",
+    "w": 1800,
+    "h": 1199
+   },
+   {
+    "file": "hero-2400.webp",
+    "w": 2400,
+    "h": 1599
+   }
+  ],
+  "alt": "Excavator raising a full bucket of earth against a deep blue sky",
+  "w": 1800,
+  "h": 1199
+ },
+ "hero-m": {
+  "variants": [
+   {
+    "file": "hero-m-760.webp",
+    "w": 760,
+    "h": 1114
+   },
+   {
+    "file": "hero-m.webp",
+    "w": 1400,
+    "h": 2052
+   }
+  ],
+  "alt": "Excavator raising a full bucket of earth against a deep blue sky",
+  "w": 1400,
+  "h": 2052
+ },
+ "home-finished": {
+  "variants": [
+   {
+    "file": "home-finished-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "home-finished-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "home-finished-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "home-finished.webp",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "alt": "Finished brick home with a two-car garage and landscaped lawn",
+  "w": 1600,
+  "h": 1067
+ },
+ "landscape": {
+  "variants": [
+   {
+    "file": "landscape-560.webp",
+    "w": 560,
+    "h": 419
+   },
+   {
+    "file": "landscape-800.webp",
+    "w": 800,
+    "h": 599
+   },
+   {
+    "file": "landscape-1200.webp",
+    "w": 1200,
+    "h": 899
+   },
+   {
+    "file": "landscape.webp",
+    "w": 1800,
+    "h": 1348
+   }
+  ],
+  "alt": "Aerial view of rolling farmland and homes at golden hour",
+  "w": 1800,
+  "h": 1348
+ },
+ "loading": {
+  "variants": [
+   {
+    "file": "loading-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "loading-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "loading-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "loading.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "loading-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Excavator loading an articulated dump truck at a subdivision",
+  "w": 1600,
+  "h": 1067
+ },
+ "loading-m": {
+  "variants": [
+   {
+    "file": "loading-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "loading-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Excavator loading an articulated dump truck at a subdivision",
+  "w": 1200,
+  "h": 2180
+ },
+ "pond": {
+  "variants": [
+   {
+    "file": "pond-560.webp",
+    "w": 560,
+    "h": 371
+   },
+   {
+    "file": "pond-800.webp",
+    "w": 800,
+    "h": 530
+   },
+   {
+    "file": "pond-1200.webp",
+    "w": 1200,
+    "h": 795
+   },
+   {
+    "file": "pond.webp",
+    "w": 1600,
+    "h": 1060
+   }
+  ],
+  "alt": "White barn reflected in a calm farm pond",
+  "w": 1600,
+  "h": 1060
+ },
+ "pond-aerial": {
+  "variants": [
+   {
+    "file": "pond-aerial-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "pond-aerial-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "pond-aerial-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "pond-aerial.webp",
+    "w": 1600,
+    "h": 1200
+   }
+  ],
+  "alt": "Aerial view of a pond between farm fields",
+  "w": 1600,
+  "h": 1200
+ },
+ "road-sunset": {
+  "variants": [
+   {
+    "file": "road-sunset-560.webp",
+    "w": 560,
+    "h": 560
+   },
+   {
+    "file": "road-sunset-800.webp",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "file": "road-sunset-1200.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "file": "road-sunset.webp",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "alt": "Gravel country road through fields at sunset",
+  "w": 1600,
+  "h": 1600
+ },
+ "rock": {
+  "variants": [
+   {
+    "file": "rock-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "rock-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "rock-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "rock.webp",
+    "w": 1600,
+    "h": 1200
+   }
+  ],
+  "alt": "Two excavators breaking and loading rock in a cut",
+  "w": 1600,
+  "h": 1200
+ },
+ "septic": {
+  "variants": [
+   {
+    "file": "septic-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "septic-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "septic-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "septic.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "septic-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "Compact excavator with coils of drain pipe in a grassy field",
+  "w": 1600,
+  "h": 1067
+ },
+ "septic-2": {
+  "variants": [
+   {
+    "file": "septic-2-560.webp",
+    "w": 560,
+    "h": 371
+   },
+   {
+    "file": "septic-2-800.webp",
+    "w": 800,
+    "h": 530
+   },
+   {
+    "file": "septic-2-1200.webp",
+    "w": 1200,
+    "h": 795
+   },
+   {
+    "file": "septic-2.webp",
+    "w": 1600,
+    "h": 1060
+   }
+  ],
+  "alt": "Mini excavator digging on the edge of a green farm field",
+  "w": 1600,
+  "h": 1060
+ },
+ "septic-m": {
+  "variants": [
+   {
+    "file": "septic-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "septic-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Compact excavator with coils of drain pipe in a grassy field",
+  "w": 1200,
+  "h": 2180
+ },
+ "subdivision": {
+  "variants": [
+   {
+    "file": "subdivision-560.webp",
+    "w": 560,
+    "h": 373
+   },
+   {
+    "file": "subdivision-800.webp",
+    "w": 800,
+    "h": 534
+   },
+   {
+    "file": "subdivision-1200.webp",
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "file": "subdivision.webp",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "file": "subdivision-2400.webp",
+    "w": 2400,
+    "h": 1600
+   }
+  ],
+  "alt": "New subdivision lots and roads carved into green hills",
+  "w": 1600,
+  "h": 1067
+ },
+ "subdivision-m": {
+  "variants": [
+   {
+    "file": "subdivision-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "subdivision-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "New subdivision lots and roads carved into green hills",
+  "w": 1200,
+  "h": 2180
+ },
+ "supervision": {
+  "variants": [
+   {
+    "file": "supervision-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "supervision-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "supervision-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "supervision.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "file": "supervision-2400.webp",
+    "w": 2400,
+    "h": 1800
+   }
+  ],
+  "alt": "Two supervisors in hard hats reviewing a foundation site",
+  "w": 1600,
+  "h": 1200
+ },
+ "supervision-m": {
+  "variants": [
+   {
+    "file": "supervision-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "supervision-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Two supervisors in hard hats reviewing a foundation site",
+  "w": 1200,
+  "h": 2180
+ },
+ "trench-aerial": {
+  "variants": [
+   {
+    "file": "trench-aerial-560.webp",
+    "w": 560,
+    "h": 420
+   },
+   {
+    "file": "trench-aerial-800.webp",
+    "w": 800,
+    "h": 600
+   },
+   {
+    "file": "trench-aerial-1200.webp",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "file": "trench-aerial.webp",
+    "w": 1600,
+    "h": 1200
+   }
+  ],
+  "alt": "Aerial view of an excavator trenching beside long spoil piles",
+  "w": 1600,
+  "h": 1200
+ },
+ "trench-mini": {
+  "variants": [
+   {
+    "file": "trench-mini-560.webp",
+    "w": 560,
+    "h": 843
+   },
+   {
+    "file": "trench-mini-800.webp",
+    "w": 800,
+    "h": 1204
+   },
+   {
+    "file": "trench-mini.webp",
+    "w": 1196,
+    "h": 1800
+   }
+  ],
+  "alt": "Mini excavator digging a narrow utility trench",
+  "w": 1196,
+  "h": 1800
+ },
+ "utilities": {
+  "variants": [
+   {
+    "file": "utilities-560.webp",
+    "w": 560,
+    "h": 329
+   },
+   {
+    "file": "utilities-800.webp",
+    "w": 800,
+    "h": 470
+   },
+   {
+    "file": "utilities-1200.webp",
+    "w": 1200,
+    "h": 705
+   },
+   {
+    "file": "utilities.webp",
+    "w": 1600,
+    "h": 940
+   },
+   {
+    "file": "utilities-2400.webp",
+    "w": 2400,
+    "h": 1410
+   }
+  ],
+  "alt": "Blue water main with gate valves installed in an open trench",
+  "w": 1600,
+  "h": 940
+ },
+ "utilities-m": {
+  "variants": [
+   {
+    "file": "utilities-m-760.webp",
+    "w": 760,
+    "h": 1381
+   },
+   {
+    "file": "utilities-m.webp",
+    "w": 1200,
+    "h": 2180
+   }
+  ],
+  "alt": "Blue water main with gate valves installed in an open trench",
+  "w": 1200,
+  "h": 2180
+ },
+ "yard-excavator": {
+  "variants": [
+   {
+    "file": "yard-excavator-560.webp",
+    "w": 560,
+    "h": 700
+   },
+   {
+    "file": "yard-excavator-800.webp",
+    "w": 800,
+    "h": 1000
+   },
+   {
+    "file": "yard-excavator-1200.webp",
+    "w": 1200,
+    "h": 1500
+   },
+   {
+    "file": "yard-excavator.webp",
+    "w": 1440,
+    "h": 1800
+   }
+  ],
+  "alt": "Excavator working in a residential front yard",
+  "w": 1440,
+  "h": 1800
+ }
+}

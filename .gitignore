@@ -1,0 +1,13 @@
+# Preview build (node build.mjs recreates it)
+site/
+
+# Upload packages and QA screenshots
+*.zip
+qa-live/
+
+# Local Hostinger link (holds the hosting account username; keep it out of a public repo)
+.hostinger/
+
+node_modules/
+__pycache__/
+.DS_Store
